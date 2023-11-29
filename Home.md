@@ -1,1 +1,1 @@
-http://docs.myconnector.ru
+https://docs.myconnector.ru
